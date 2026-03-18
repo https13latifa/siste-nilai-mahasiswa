@@ -1,0 +1,72 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background-color: blanchedalmond;
+}
+h1 {
+    color: #333;
+    padding: 10px;
+
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+button :hover {
+    background: rgb(138, 82, 12);
+}
+
+#output {
+    margin-top: 20px;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid rgb(226, 223, 221);
+    padding: 10px;
+}
+.card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Foto */
+.foto {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+/* Warna berdasarkan grade */
+.A { background: #bb63ff; color: white; }
+.B { background: #5B58EB; color: white; }
+.C { background: #56E1E9;color: white; }
+.D { background: #112C71;color: white; }
+.E { background: #0A2353; color: white; }
+
+/* Badge status */
+.status {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.lulus {
+    background: green;
+    color: white;
+}
+
+.tidak {
+    background: red;
+    color: white;
+}
